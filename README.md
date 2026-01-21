@@ -1,0 +1,1 @@
+canhao de newton feito no Gemini. Promt:   Escreva um código HTML/CSS/JS em um único arquivo que simule um canhão de Newton. O programa deve rodar em mobile, e pode ser disparado com o dedo/touch screen. A física e a gravidade devem ser realistas
